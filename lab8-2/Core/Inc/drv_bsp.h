@@ -1,0 +1,54 @@
+#ifndef __DRV_BSP_H
+#define __DRV_BSP_H
+
+#include "main.h"
+
+#define BSP_DC24_LU_ON (1 << 0)
+#define BSP_DC24_LD_ON (1 << 1)
+#define BSP_DC24_RU_ON (1 << 2)
+#define BSP_DC24_RD_ON (1 << 3)
+
+#define BSP_LED_R_ON (1 << 4)
+#define BSP_LED_G_ON (1 << 5)
+
+#define BSP_LED_1_ON (1 << 6)
+#define BSP_LED_2_ON (1 << 7)
+#define BSP_LED_3_ON (1 << 8)
+#define BSP_LED_4_ON (1 << 9)
+#define BSP_LED_5_ON (1 << 10)
+#define BSP_LED_6_ON (1 << 11)
+#define BSP_LED_7_ON (1 << 12)
+#define BSP_LED_8_ON (1 << 13)
+
+typedef enum
+{
+  BSP_DC24_Status_DISABLED = 0,
+  BSP_DC24_Status_ENABLED
+} Enum_BSP_DC24_Status;
+
+typedef enum
+{
+  BSP_LED_Status_ENABLED = 0,
+  BSP_LED_Status_DISABLED
+} Enum_BSP_LED_Status;
+
+void BSP_Init(uint32_t Status);
+
+void BSP_DC24_LU(Enum_BSP_DC24_Status Status);
+void BSP_DC24_LD(Enum_BSP_DC24_Status Status);
+void BSP_DC24_RU(Enum_BSP_DC24_Status Status);
+void BSP_DC24_RD(Enum_BSP_DC24_Status Status);
+
+void BSP_LED_R(Enum_BSP_LED_Status Status);
+void BSP_LED_G(Enum_BSP_LED_Status Status);
+
+void BSP_LED_1(Enum_BSP_LED_Status Status);
+void BSP_LED_2(Enum_BSP_LED_Status Status);
+void BSP_LED_3(Enum_BSP_LED_Status Status);
+void BSP_LED_4(Enum_BSP_LED_Status Status);
+void BSP_LED_5(Enum_BSP_LED_Status Status);
+void BSP_LED_6(Enum_BSP_LED_Status Status);
+void BSP_LED_7(Enum_BSP_LED_Status Status);
+void BSP_LED_8(Enum_BSP_LED_Status Status);
+
+#endif
